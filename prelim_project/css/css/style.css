@@ -1,0 +1,36 @@
+body{
+    background-color: rgba(215, 250, 231, 0.842);
+    display: flex;
+    justify-content: center;
+    align-items: cneter;
+    height: 100vh;
+
+}
+.container{
+    background-color: rgba(215, 230, 250, 0.37);
+    padding: 30px 40px;
+    border-radius: 10px;
+    text-align: center;
+    box-shadow:0 4px 0px rgb(0,0,0.2);
+
+}
+label{
+    display: block;
+    margin-bottom: 5px;
+    color:#555555 ;
+
+}
+input-group{
+    margin-bottom: 15px;
+    
+}
+input[type="text"]{
+    width: calc(100%-20px);
+    border: 1px solid #ccc;
+    border-radius: 25px;
+
+}
+h1{
+    color:#333333
+    margin-botton:20px;
+}
